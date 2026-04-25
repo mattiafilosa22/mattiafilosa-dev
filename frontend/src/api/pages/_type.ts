@@ -1,0 +1,11 @@
+export interface Page {
+  id: string;
+  title: string;
+  slug: string;
+}
+
+export interface PagesResponse {
+  pages: {
+    nodes: Page[];
+  };
+}
